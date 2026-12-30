@@ -1,5 +1,7 @@
 #lang info
 
+(define name "websocket")
+
 (define collection "websocket")
 (define version "0.2")
 (define deps '("base" "net-lib"))
